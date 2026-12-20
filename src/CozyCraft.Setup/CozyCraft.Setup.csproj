@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <AssemblyName>CozyCraftSetup</AssemblyName>
+    <Product>CozyCraft Installer</Product>
+    <ApplicationIcon Condition="Exists('Hearth.ico')">Hearth.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="reim1_oldGrowth.jpg" />
+    <Resource Include="Hearth.ico" />
+  </ItemGroup>
+  <ItemGroup><ProjectReference Include="../CozyCraft.Core/CozyCraft.Core.csproj"/></ItemGroup>
+</Project>

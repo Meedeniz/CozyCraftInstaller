@@ -1,0 +1,127 @@
+<Window x:Class="CozyCraft.Setup.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Icon="Hearth.ico"
+        Title="CozyCraft Setup" Width="796" Height="768" MinWidth="640" MinHeight="525"
+        WindowStartupLocation="CenterScreen" Closing="WindowClosing" PreviewKeyDown="KeyPressed"
+        FontFamily="{DynamicResource {x:Static SystemFonts.MessageFontFamilyKey}}"
+        FontSize="{DynamicResource {x:Static SystemFonts.MessageFontSizeKey}}"
+        Background="{DynamicResource {x:Static SystemColors.WindowBrushKey}}"
+        Foreground="{DynamicResource {x:Static SystemColors.WindowTextBrushKey}}"
+        TextOptions.TextFormattingMode="Display" UseLayoutRounding="True">
+ <Window.Resources>
+  <DataTemplate x:Key="ProjectLink">
+   <TextBlock Style="{StaticResource Field}">
+    <Hyperlink Tag="{Binding Project}" Click="VisitPage" ToolTip="{Binding Hint}">
+     <Hyperlink.Style>
+      <Style TargetType="Hyperlink">
+       <Setter Property="Foreground" Value="{DynamicResource {x:Static SystemColors.HotTrackBrushKey}}"/>
+       <Style.Triggers>
+        <DataTrigger Binding="{Binding IsSelected, RelativeSource={RelativeSource AncestorType=DataGridRow}}" Value="True">
+         <Setter Property="Foreground" Value="{Binding Foreground, RelativeSource={RelativeSource AncestorType=DataGridCell}}"/>
+        </DataTrigger>
+       </Style.Triggers>
+      </Style>
+     </Hyperlink.Style>
+     <Run Text="{Binding Name, Mode=OneWay}"/>
+    </Hyperlink>
+   </TextBlock>
+  </DataTemplate>
+ </Window.Resources>
+ <Grid>
+  <Grid.RowDefinitions>
+   <RowDefinition Height="0.31*" MaxHeight="178"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/>
+  </Grid.RowDefinitions>
+  <Border BorderThickness="0,0,0,1" BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}">
+   <Border.Background>
+    <ImageBrush ImageSource="reim1_oldGrowth.jpg" Stretch="UniformToFill" Viewbox="0,0.06,1,0.94" AlignmentX="Center" AlignmentY="Top"/>
+   </Border.Background>
+  </Border>
+  <Grid Grid.Row="1" Margin="20,14,20,12" x:Name="Home">
+   <Grid.RowDefinitions>
+    <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/>
+   </Grid.RowDefinitions>
+   <StackPanel>
+    <TextBlock Style="{StaticResource Heading}">Welcome to CozyCraft Setup</TextBlock>
+    <TextBlock Text="Setup checks Minecraft Java releases from newest to oldest and recommends the latest one supported by Fabric and all required content. It installs everything in a separate profile. CozyCraft itself is not a mod."/>
+    <TextBlock x:Name="SourceStatus" Margin="0,5,0,0"/>
+   </StackPanel>
+   <DockPanel Grid.Row="1" Margin="0,12,0,5">
+    <TextBlock x:Name="ContentCount" DockPanel.Dock="Right" VerticalAlignment="Center"/>
+    <TextBlock FontWeight="SemiBold">Included content</TextBlock>
+   </DockPanel>
+   <DataGrid Grid.Row="2" x:Name="Contents" AutomationProperties.Name="Included content">
+    <DataGrid.Columns>
+     <DataGridTemplateColumn Header="Name" Width="1.25*" SortMemberPath="Name" CellTemplate="{StaticResource ProjectLink}"/>
+     <DataGridTextColumn Header="Category" Width="*" Binding="{Binding Category}" ElementStyle="{StaticResource Field}"/>
+     <DataGridTextColumn Header="Reference version" Width="1.12*" Binding="{Binding Reference}" ElementStyle="{StaticResource Field}"/>
+    </DataGrid.Columns>
+   </DataGrid>
+   <StackPanel Grid.Row="3" Margin="0,10,0,0">
+    <TextBlock Margin="0,0,0,6">Complementary Reimagined by EminGT / Complementary Development is enabled by default.</TextBlock>
+    <TextBlock Text="This is an independent installer for Minecraft Java Edition. It is not an official Minecraft product and is neither approved by nor affiliated with Mojang or Microsoft. Third-party content is subject to its own licenses. This tool is provided as is, without any guarantee of compatibility."/>
+   </StackPanel>
+  </Grid>
+  <ScrollViewer Grid.Row="1" x:Name="Review" Margin="20,14,4,10" Visibility="Collapsed" VerticalScrollBarVisibility="Auto">
+   <StackPanel Margin="0,0,16,0">
+    <TextBlock x:Name="ResultHeading" Style="{StaticResource Heading}"/>
+    <TextBlock x:Name="Summary" Margin="0,0,0,7"/>
+    <WrapPanel>
+     <TextBlock Margin="0,0,26,3"><Bold>Minecraft</Bold><Run Text="  "/><Run x:Name="MatchLabel"/></TextBlock>
+     <TextBlock Margin="0,0,26,3"><Bold>Fabric Loader</Bold><Run Text="  "/><Run x:Name="LoaderLabel"/></TextBlock>
+     <TextBlock Margin="0,0,0,3"><Bold>Latest Minecraft release</Bold><Run Text="  "/><Run x:Name="LatestLabel"/></TextBlock>
+    </WrapPanel>
+    <TextBlock x:Name="Blockers" Margin="0,9,0,0" FontWeight="SemiBold"/>
+    <StackPanel x:Name="PlanPanel">
+     <Expander x:Name="RejectedVersions" Header="Why newer releases were skipped" Margin="0,2,0,4">
+      <TextBlock x:Name="SkippedList" Margin="19,4,0,4"/>
+     </Expander>
+     <TextBlock x:Name="BetaBox" Margin="0,1,0,6"><Bold>Beta versions</Bold><Run Text="  "/><Run x:Name="Betas"/></TextBlock>
+     <CheckBox x:Name="UsePins" Margin="0,0,0,6" VerticalContentAlignment="Center" Checked="PinsChanged" Unchecked="PinsChanged">Use the verified Minecraft 26.3 reference versions</CheckBox>
+     <DataGrid x:Name="FileList" Height="226" AutomationProperties.Name="Version comparison">
+      <DataGrid.Columns>
+       <DataGridTemplateColumn Header="Name" Width="1.24*" SortMemberPath="Name" CellTemplate="{StaticResource ProjectLink}"/>
+       <DataGridTextColumn Header="Compatible" Width="*" Binding="{Binding Compatible}" ElementStyle="{StaticResource Field}"/>
+       <DataGridTemplateColumn Header="Latest published" Width="1.04*" SortMemberPath="Latest">
+        <DataGridTemplateColumn.CellTemplate>
+         <DataTemplate>
+          <TextBlock Style="{StaticResource Field}" Text="{Binding Latest}" ToolTip="{Binding Source}"/>
+         </DataTemplate>
+        </DataGridTemplateColumn.CellTemplate>
+       </DataGridTemplateColumn>
+       <DataGridTemplateColumn Header="To install" Width="*" SortMemberPath="Selected">
+        <DataGridTemplateColumn.CellTemplate>
+         <DataTemplate>
+          <TextBlock Style="{StaticResource Field}" Text="{Binding Selected}" FontWeight="SemiBold" ToolTip="{Binding FileName}"/>
+         </DataTemplate>
+        </DataGridTemplateColumn.CellTemplate>
+       </DataGridTemplateColumn>
+      </DataGrid.Columns>
+     </DataGrid>
+     <TextBlock x:Name="ComparisonNote" Margin="0,5,0,9"/>
+     <TextBlock FontWeight="SemiBold" Margin="0,0,0,3">Installation plan</TextBlock>
+     <TextBlock x:Name="PlanDetails"/>
+     <TextBlock x:Name="Location" Margin="0,4,0,6"/>
+     <Expander Header="File verification and third-party licenses">
+      <StackPanel>
+       <TextBlock Margin="0,6" Text="Setup verifies Modrinth downloads and the three included CurseForge files with SHA-512. It keeps existing worlds in their original profile. Multiplayer servers also need ItemPhysic Full and its dependencies."/>
+       <TextBox x:Name="NoticeText" IsReadOnly="True" TextWrapping="Wrap" Height="130" Padding="5" VerticalScrollBarVisibility="Auto"/>
+      </StackPanel>
+     </Expander>
+    </StackPanel>
+   </StackPanel>
+  </ScrollViewer>
+  <StackPanel x:Name="Busy" Visibility="Collapsed" Grid.Row="1" Margin="26,28">
+   <TextBlock x:Name="TaskTitle" Style="{StaticResource Heading}"/>
+   <TextBlock x:Name="Activity" Margin="0,6,0,10"/>
+   <ProgressBar Height="17" IsIndeterminate="True" Foreground="{DynamicResource {x:Static SystemColors.HighlightBrushKey}}"/>
+  </StackPanel>
+  <Border Grid.Row="2" BorderThickness="0,1,0,0" BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}"
+          Background="{DynamicResource {x:Static SystemColors.ControlBrushKey}}" Padding="18,12">
+   <DockPanel>
+    <Button x:Name="Dismiss" DockPanel.Dock="Right" Click="DismissSetup">Cancel</Button>
+    <Button x:Name="Next" DockPanel.Dock="Right" Click="NextStep" IsDefault="True">Check compatibility</Button>
+    <Button x:Name="Back" DockPanel.Dock="Right" Click="GoBack" Visibility="Collapsed">Back</Button>
+    <TextBlock x:Name="Foot" Text="Click a name to open its official page." VerticalAlignment="Center" Margin="0,0,10,0"/>
+   </DockPanel>
+  </Border>
+ </Grid>
+</Window>
