@@ -1,0 +1,23 @@
+**/bin/
+**/obj/
+.vs/
+artifacts/
+*.user
+*.jar
+*.zip
+*.exe
+*.log
+*.pdb
+*.tmp
+# Private artwork inputs and generated previews
+src/CozyCraft.Setup/Hearth.ico
+src/CozyCraft.Setup/reim1_oldGrowth.jpg
+docs/*.png
+# Local configuration and signing material
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.snk
+*.secrets.json

@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CozyCraft.Core/CozyCraft.Core.csproj" />
+    <Project Path="src/CozyCraft.Setup/CozyCraft.Setup.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CozyCraft.Tests/CozyCraft.Tests.csproj" />
+  </Folder>
+</Solution>
