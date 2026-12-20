@@ -1,5 +1,8 @@
 <h1 align="center">CozyCraft</h1>
 <p align="center"><strong>A Windows installer for a ready-to-play Minecraft Java profile</strong></p>
+<p align="center">
+  <a href="https://github.com/Meedeniz/CozyCraftInstaller/releases/download/v0.3.0/CozyCraftSetup.exe"><img src="download.svg" width="360" alt="Download CozyCraftSetup.exe for Windows x64"></a>
+</p>
 <p align="center">Windows x64 &nbsp; · &nbsp; Minecraft 26.3 &nbsp; · &nbsp; Fabric 0.20.1 &nbsp; · &nbsp; Setup 0.3.0</p>
 <p align="center"><a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#included-content">Included content</a> &nbsp; · &nbsp; <a href="#updates">Updates</a> &nbsp; · &nbsp; <a href="docs/Credits.md">Credits</a> &nbsp; · &nbsp; <a href="CHANGELOG.md">Release notes</a></p>
 
@@ -11,14 +14,14 @@ CozyCraft sets up a separate **CozyCraft 26.3** installation in the official Min
 |:---:|:---:|:---:|:---:|
 | **31** | **4** | **1** | **36** |
 
-> **Release candidate** · The Windows installer has passed an isolated installation test. Public binary distribution is pending [permission checks](docs/Credits.md#checks-before-a-public-pack-release) and a real launcher and game test. The source archive contains no mod or game binaries.
+> Setup passed an isolated installation test. Launching the profile in the official Minecraft Launcher and testing it in-game are still pending.
 
 ## Installation
 
 Use Windows 10 or 11 x64, an internet connection and a licensed Minecraft Java Edition account. Setup is self-contained. No separate .NET installation is needed to run it.
 
 1. Open the [official Minecraft Launcher](https://www.minecraft.net/download). Sign in there, start Java Edition once, then close Minecraft and the launcher.
-2. Check the SHA-256 of your trusted copy of `CozyCraftSetup.exe` against its supplied `.sha256` file. This candidate is unsigned.
+2. Download [CozyCraftSetup.exe](https://github.com/Meedeniz/CozyCraftInstaller/releases/download/v0.3.0/CozyCraftSetup.exe). The Windows installer is unsigned.
 3. Double-click the EXE. Choose **Check compatibility**. Click any project name to see its original page.
 4. Review the selected versions, beta labels and destination. Choose **Download & install**. Click **OK** when installation finishes.
 5. In **Minecraft Launcher → Java Edition → Installations**, select **CozyCraft 26.3** with the lit furnace icon and press **Play**. Enable the launcher's modded installations filter if needed.
@@ -51,7 +54,7 @@ Setup prefers stable files, excludes Minecraft snapshots, alpha builds and unsta
 
 A clean installation downloads **33 files directly from Modrinth**. Three required mods have no verified alternative release feed that this installer can use automatically. CurseForge requires [authenticated file downloads](https://blog.curseforge.com/introducing-api-key-authentication-for-curseforge-file-downloads/) and respects each author's [distribution setting](https://support.curseforge.com/support/solutions/articles/9000207877-project-distribution-toggle). Its [developer terms](https://support.curseforge.com/support/solutions/articles/9000207405-curseforge-3rd-party-api-terms-and-conditions) restrict credential sharing.
 
-To avoid asking players to find individual JARs, the local preview includes three unmodified files. Setup checks each against its fixed SHA-512 before installation. The EXE does not query CurseForge for new versions. The three **saved** comparison labels were checked on 20 December 2026.
+Setup includes these three mods unchanged and verifies each file before installation. You don't need to download the JARs yourself. The EXE does not query CurseForge for new versions. The three **saved** comparison labels were checked on 20 December 2026.
 
 | Included file | Version | Purpose |
 | --- | --- | --- |
@@ -63,7 +66,7 @@ To avoid asking players to find individual JARs, the local preview includes thre
 
 ## Files and recovery
 
-The [launcher profile](docs/Launcher.md) uses `%APPDATA%\.minecraft\CozyCraft\instances\26.3`. Reinstalling reuses verified files, preserves saves and backs up managed files under `CozyCraft\backups\26.3`. Downloads and settings are staged before the final file swap. A network failure, cancellation during staging or failed checksum leaves the current installation in place.
+The [launcher profile](docs/Launcher.md) uses `%APPDATA%\.minecraft\CozyCraft\instances\26.3`. Reinstalling reuses verified files, preserves saves and backs up managed files under `CozyCraft\backups\26.3`. Downloads and settings are staged before the final file swap. A network failure, cancellation during staging or failed file check leaves the current installation in place.
 
 Keep independent world backups. A system or power failure during the final swap may require manual recovery. Visual effects can vary by GPU and shader settings. Multiplayer servers also need ItemPhysic Full and its dependencies.
 

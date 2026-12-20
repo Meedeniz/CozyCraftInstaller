@@ -1,13 +1,13 @@
 # Release notes
 
-## 0.3.0 · Windows x64 release candidate · 2026-12-20
+## 0.3.0 · Windows x64 · 2026-12-20
 
 - Added Animated Items 1.7.1, Visual Effects+ 1.4.0 beta and Polytone 26.3-6.9.1 beta. The reference plan covers 31 Fabric JARs, four resource packs and one shader.
 - Enable both resource packs in the CozyCraft profile automatically. Visual Effects+ has highest priority. Check the Polytone and Sodium version restrictions before registration.
 - Ship one installer with three verified built-in files. This version supports Minecraft Java 26.3. Changes to the built-in set require a new installer.
 - Exclude development credentials, local source paths and debugging symbols from the release build.
 - [Complementary Reimagined](https://www.complementary.dev/reimagined/) by EminGT / Complementary Development is enabled by default. Report integration issues to the CozyCraft maintainer.
-- Windows tests and live provider checks are documented in [Verification](docs/Verification.md). In-game checks and [distribution review](docs/Credits.md#checks-before-a-public-pack-release) are pending.
+- Windows tests and live provider checks are documented in [Verification](docs/Verification.md). In-game checks are pending. See the [third-party distribution notes](docs/Credits.md#checks-before-a-public-pack-release).
 
 ## 0.2.0 · Windows x64 private preview · 2026-12-20
 
