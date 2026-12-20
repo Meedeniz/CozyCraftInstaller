@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <EmbeddedResource Include="../../catalog/*.json" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../../docs/ThirdPartyNotices.txt" LogicalName="ThirdPartyNotices.txt" />
+    <InternalsVisibleTo Include="CozyCraft.Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="$(CozyDependencies)\weather-glass-1757481-9613436.jar" LogicalName="bundled.1757481.9613436.jar" />
+    <EmbeddedResource Include="$(CozyDependencies)\hold-my-items-iris-crash-fix-1869941-10247669.jar" LogicalName="bundled.1869941.10247669.jar" />
+    <EmbeddedResource Include="$(CozyDependencies)\cinematic-interactions-1743441-9220070.jar" LogicalName="bundled.1743441.9220070.jar" />
+  </ItemGroup>
+</Project>
