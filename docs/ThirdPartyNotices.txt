@@ -1,0 +1,47 @@
+CozyCraft Setup 0.3.0 • Third-party notices
+These notices cover the three original reference versions. For updates,
+also see the authors' license files inside the installed JARs and the
+current project pages linked in Setup.
+
+Weather Glass 0.6.2 · Fabric 26.3
+https://www.curseforge.com/minecraft/mc-mods/weather-glass/files/9613436
+Required Notice: Copyright (c) 2026 DuffoPuffo (https://www.curseforge.com/minecraft/mc-mods/weather-glass)
+Licensor Line of Business: Weather Glass, weather effects on glass for Minecraft (https://www.curseforge.com/minecraft/mc-mods/weather-glass)
+PolyForm Shield License 1.0.0
+https://polyformproject.org/licenses/shield/1.0.0
+The original JAR retains LICENSE_Weather Glass and all upstream notices.
+
+Cinematic Interactions 0.18.2 · Fabric 26.3
+https://www.curseforge.com/minecraft/mc-mods/cinematic-interactions/files/9220070
+The original JAR retains its MIT LICENSE. The included hammer model and textures
+are adapted from Just a Hammer by RDiamonds under CC BY 4.0.
+https://sketchfab.com/3d-models/just-a-hammer-0b069177ed664af1b8efec018bc55cee
+https://creativecommons.org/licenses/by/4.0/
+The mod author converted geometry to Minecraft JSON, remapped UVs, renamed
+textures and adjusted the scale and grip. CozyCraft makes no further changes.
+https://github.com/neoldev/CinematicInteractions/blob/main/CREDITS.md
+
+Hold My Items Iris Crash Fix 1.0.0
+https://www.curseforge.com/minecraft/mc-mods/hold-my-items-iris-crash-fix/files/10247669
+
+MIT License
+Cinematic Interactions code — Copyright (c) 2026 Southware
+Hold My Items Iris Crash Fix — Copyright (c) 2026 Tylor Kok
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
