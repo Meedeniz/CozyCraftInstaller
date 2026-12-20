@@ -1,0 +1,592 @@
+{
+  "packageVersion": "0.3.0",
+  "minecraft": "26.3",
+  "fabric": "0.20.1",
+  "profileSha256": "2c529f482b20238ecacf3c58e5873edcfbcd170bfa437b29014ae87255e17622",
+  "files": [
+    {
+      "projectId": "AANobbMI",
+      "versionId": "tFcTKXDx",
+      "version": "mc26.3-0.9.3-fabric",
+      "channel": "release",
+      "fileName": "sodium-fabric-0.9.3\u002Bmc26.3.jar",
+      "sha512": "fa087631e4677b571336974452ba2d21360c4f844325c1fe1695ee3907c3679212aea9081405c6793d55930b88661d62b615342453719a27cf11184946603dc4",
+      "size": 1914989,
+      "download": "https://cdn.modrinth.com/data/AANobbMI/versions/tFcTKXDx/sodium-fabric-0.9.3%2Bmc26.3.jar",
+      "edges": []
+    },
+    {
+      "projectId": "gvQqBUqZ",
+      "versionId": "W9og9eYF",
+      "version": "mc26.3-0.26.6-fabric",
+      "channel": "release",
+      "fileName": "lithium-fabric-0.26.6\u002Bmc26.3.jar",
+      "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403",
+      "size": 924614,
+      "download": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+      "edges": []
+    },
+    {
+      "projectId": "YL57xq9U",
+      "versionId": "fvZhQOqk",
+      "version": "1.12.3\u002B26.3-fabric",
+      "channel": "release",
+      "fileName": "iris-fabric-1.12.3\u002Bmc26.3.jar",
+      "sha512": "c6c3017eec6cf816bd672389d0332f2d3f99f54131aaf2c0644d2f8adc9251e6391d0a2228905d6b0b021f1dcb84ef532969ec495b258150080cbfb405510b3b",
+      "size": 3233440,
+      "download": "https://cdn.modrinth.com/data/YL57xq9U/versions/fvZhQOqk/iris-fabric-1.12.3%2Bmc26.3.jar",
+      "edges": [
+        {
+          "projectId": "AANobbMI",
+          "versionId": "tFcTKXDx",
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "yBW8D80W",
+      "versionId": "psn1Sf1S",
+      "version": "4.13.1\u002B26.3",
+      "channel": "release",
+      "fileName": "lambdynamiclights-4.13.1\u002B26.3.jar",
+      "sha512": "c65af11f91ac026e2c88030ccee91bbd9c40f35c5b9945aad845bf7d2b7277340332898f65f11bcb9ec09a8e026ab08eb3da279eddbcc11e0144c66d3d2240e6",
+      "size": 1345731,
+      "download": "https://cdn.modrinth.com/data/yBW8D80W/versions/psn1Sf1S/lambdynamiclights-4.13.1%2B26.3.jar",
+      "edges": [
+        {
+          "projectId": "reCfnRvJ",
+          "versionId": null,
+          "incompatible": true
+        },
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "PxQSWIcD",
+          "versionId": null,
+          "incompatible": true
+        }
+      ]
+    },
+    {
+      "projectId": "1IjD5062",
+      "versionId": "Jt2sCWTQ",
+      "version": "3.0.1\u002B26.3",
+      "channel": "release",
+      "fileName": "continuity-3.0.1\u002B26.3.jar",
+      "sha512": "1ec1e3b2f73c26b19445d664822a8936e9076f4d8855a2ed5fac19786daa8da42da8fdc9526c4a53c227a82819a87ad8e73d5b4fc003f6519c50454c33014f04",
+      "size": 1002033,
+      "download": "https://cdn.modrinth.com/data/1IjD5062/versions/Jt2sCWTQ/continuity-3.0.1%2B26.3.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "1757481",
+      "versionId": "9613436",
+      "version": "0.6.2",
+      "channel": "release",
+      "fileName": "weatherglass-0.6.2-26.3-fabric.jar",
+      "sha512": "35b75e36aad1bd59ed166d0be05d6e60f8723887c7d994257610e592822f45c55a993e55252638f6acedc1d8a030f449297a0a99b7bf5af701d370a796cde93e",
+      "size": 640601,
+      "download": null,
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "nrikgvxm",
+      "versionId": "SccvbU3Z",
+      "version": "v4.0.5\u002B26.3-fabric",
+      "channel": "release",
+      "fileName": "particlerain-4.0.5\u002B26.3-fabric.jar",
+      "sha512": "b905abcbe06a6d07a0333a8f3dce399756dc068a2bd29ec77eee47aa0c4ffe42cb42e9180365e5edec09e4b40a11a2492dcaa684129514c53886f01f8de8e044",
+      "size": 631444,
+      "download": "https://cdn.modrinth.com/data/nrikgvxm/versions/SccvbU3Z/particlerain-4.0.5%2B26.3-fabric.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "4q8UOK1d",
+      "versionId": "igsrd43g",
+      "version": "1.15.3",
+      "channel": "release",
+      "fileName": "SubtleEffects-fabric-26.3-1.15.3.jar",
+      "sha512": "8f8dec70514af9a5622cec5dbeb464d5c2435017d8212a3af6f8f91907177b97875ed2fbcd362193f16320023c0773e55cd916486088fa260c787f69a14a4b4d",
+      "size": 3546137,
+      "download": "https://cdn.modrinth.com/data/4q8UOK1d/versions/igsrd43g/SubtleEffects-fabric-26.3-1.15.3.jar",
+      "edges": [
+        {
+          "projectId": "hYykXjDp",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "gP8Rl27v",
+      "versionId": "bvRcZx9a",
+      "version": "v1.5.1.1-Fabric-26.3.x",
+      "channel": "release",
+      "fileName": "LivingWind-Fabric-26.3.x-v1.5.1.1.jar",
+      "sha512": "1a326b7e0afd2275054129b0eb479f2b8e2e4108dcf8632deadeaebf35e386e251083fff73e8fd59fe4e99365ddd7d00e52ccc3468e3716e1e95ace69884d4e5",
+      "size": 20873538,
+      "download": "https://cdn.modrinth.com/data/gP8Rl27v/versions/bvRcZx9a/LivingWind-Fabric-26.3.x-v1.5.1.1.jar",
+      "edges": []
+    },
+    {
+      "projectId": "IAzUFvS6",
+      "versionId": "LkxiwjWg",
+      "version": "1.3.15",
+      "channel": "release",
+      "fileName": "fwa\u002B26.3-1.3.15.jar",
+      "sha512": "50c147c582d01be42537f45d18dcf7b9f37ac94d594148c1a602867b8008f7e9d3c07013fa850858085c26b1dd5b05924f01b469b931c4f702ad523d34b02d9d",
+      "size": 227633,
+      "download": "https://cdn.modrinth.com/data/IAzUFvS6/versions/LkxiwjWg/fwa%2B26.3-1.3.15.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "aT8BzaOj",
+      "versionId": "dPCINVjI",
+      "version": "1.8.18",
+      "channel": "release",
+      "fileName": "ItemPhysic_FABRIC_v1.8.18_mc26.3.jar",
+      "sha512": "82f3c6fde5b5adc2b553b67cf7feb08df62b3b36e8920afb3b97aa09e18660eddb6eeb342195794454dddd7cb9b64a8f7c609db7bbbcb7044f5e6d53544f4f8c",
+      "size": 61970,
+      "download": "https://cdn.modrinth.com/data/aT8BzaOj/versions/dPCINVjI/ItemPhysic_FABRIC_v1.8.18_mc26.3.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "OsZiaDHq",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "AP8rDDLS",
+      "versionId": "oPZbBEqa",
+      "version": "6.0.1",
+      "channel": "release",
+      "fileName": "holdmyitems-6.0.1-fabric-26.3.jar",
+      "sha512": "09c3490264f94111a323ab9eb9b36576b68abccfd89f1d28834acf4dda7fed8b811b804b0b44149dd27d4f8e782ce2f6b3510e4ef5a9f04e66a6598cdca5fb47",
+      "size": 2563294,
+      "download": "https://cdn.modrinth.com/data/AP8rDDLS/versions/oPZbBEqa/holdmyitems-6.0.1-fabric-26.3.jar",
+      "edges": []
+    },
+    {
+      "projectId": "1869941",
+      "versionId": "10247669",
+      "version": "1.0.0",
+      "channel": "release",
+      "fileName": "hmi-iris-fix-1.0.0.jar",
+      "sha512": "5a3d0b29d8d3db2c4f7e3f29970ef19c21afd778a84662b07ad44c8433c7eb62317661193df322c4dd33a67b7fe6ddc0aa74cee1884760803d5d4567cae62fc5",
+      "size": 4091,
+      "download": null,
+      "edges": [
+        {
+          "projectId": "YL57xq9U",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "AP8rDDLS",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "4I1XuqiY",
+      "versionId": "GVxY2L5M",
+      "version": "3.3.16-fabric-26.3",
+      "channel": "release",
+      "fileName": "entity_model_features-3.3.16-26.3-fabric.jar",
+      "sha512": "208b52b5aa4ed2b3ea0a9007a9d865ce76d4a2ff67d6df957a059d0c81ece680504fe081dcb6d1a33bdf80c1189718773588afc548b68f21009773d7f4cb9fb4",
+      "size": 686053,
+      "download": "https://cdn.modrinth.com/data/4I1XuqiY/versions/GVxY2L5M/entity_model_features-3.3.16-26.3-fabric.jar",
+      "edges": [
+        {
+          "projectId": "BVzZfTc1",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "BVzZfTc1",
+      "versionId": "sDdsuQIE",
+      "version": "7.2.10-fabric-26.3",
+      "channel": "release",
+      "fileName": "entity_texture_features-7.2.10-26.3-fabric.jar",
+      "sha512": "dc59f7f70be8752b714c560d3dd25ded7939c1e6caea047c80da07023bd1dfd43204e7d8f4d108a7f982c2f0c1e2ae85d81330667e2b86f6860d4e87892621c0",
+      "size": 826435,
+      "download": "https://cdn.modrinth.com/data/BVzZfTc1/versions/sDdsuQIE/entity_texture_features-7.2.10-26.3-fabric.jar",
+      "edges": []
+    },
+    {
+      "projectId": "rcTfTZr3",
+      "versionId": "dadB31Pe",
+      "version": "1.15.0\u002B26.3",
+      "channel": "release",
+      "fileName": "PresenceFootsteps-1.15.0\u002B26.3.jar",
+      "sha512": "c8d7a58ca3810b510d06aa081f15675389398c8d22d90dd291866b86c9adf1e938bc058c0319876962aae983992ed0984d7490c863d100535e92ae6010d377e1",
+      "size": 5770377,
+      "download": "https://cdn.modrinth.com/data/rcTfTZr3/versions/dadB31Pe/PresenceFootsteps-1.15.0%2B26.3.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "qyVF9oeo",
+      "versionId": "JETFdFk8",
+      "version": "fabric-1.5.5\u002B26.3",
+      "channel": "beta",
+      "fileName": "sound-physics-remastered-fabric-1.5.5\u002B26.3.jar",
+      "sha512": "fc3ef434e742216b8f7bd6ba69de83d982e3d7a7494176f2dd96e67eaf705c1bb839f1d775d5e420d39e081e0a5c4d5d4887bbced2966b1e1f4c8a396490861e",
+      "size": 205634,
+      "download": "https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar",
+      "edges": []
+    },
+    {
+      "projectId": "dtWC90iB",
+      "versionId": "8Z6HSCVW",
+      "version": "3.4.2",
+      "channel": "release",
+      "fileName": "mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "sha512": "90030a9f642c254ea954588b66c78ae4c65246a8c14148b23cde144d031d24dff09f4e14271ca9de78af9210165536d51b306144f442d75c2efa27517a083e0e",
+      "size": 2351343,
+      "download": "https://cdn.modrinth.com/data/dtWC90iB/versions/8Z6HSCVW/mcw-furniture-3.4.2-mc26.3fabric.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "1743441",
+      "versionId": "9220070",
+      "version": "0.18.2",
+      "channel": "release",
+      "fileName": "Cinematic Interaction-Fabric-26.3-0.18.2.jar",
+      "sha512": "76caf6d045684548e3c9c680781653de0e92fc5e9063131022c0a52784f648ba4514847d71bbe3a4e8cc272b31d2bd3ad6d479b6059b955ec5ed877eee7ec25f",
+      "size": 1079566,
+      "download": null,
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "7vxePowz",
+      "versionId": "DgSkU0Wt",
+      "version": "26.3-3.6.32",
+      "channel": "release",
+      "fileName": "FarmersDelight-26.3-3.6.32\u002Brefabricated.jar",
+      "sha512": "39c9233559dfed0a43d56b45a846fca0a7f491b1e33e4e58871f7eca8985790952d236138d5d059c01dc25b966de738a4eada0a814fb5824f9a1971e8b1c33be",
+      "size": 3501744,
+      "download": "https://cdn.modrinth.com/data/7vxePowz/versions/DgSkU0Wt/FarmersDelight-26.3-3.6.32%2Brefabricated.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "akw8BJFr",
+      "versionId": "wO50S32m",
+      "version": "1.9.1\u002B26.3-fabric",
+      "channel": "release",
+      "fileName": "handson_delight-fabric-26.3-1.9.1.jar",
+      "sha512": "ed98b1b1c5f1ce8cd8ca6552d0eb5fb093ca5d213bb0bc2b9014934dbf9238d974791553c0f3eb0d996b9da3a3ca08551112005720e9a081f112dd40e5a52712",
+      "size": 1928045,
+      "download": "https://cdn.modrinth.com/data/akw8BJFr/versions/wO50S32m/handson_delight-fabric-26.3-1.9.1.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "pyljrXOa",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "7vxePowz",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "jK2xMxSG",
+      "versionId": "1NU2weOx",
+      "version": "1.8.5-mc26.3",
+      "channel": "release",
+      "fileName": "display-delight-1.8.5-mc26.3.jar",
+      "sha512": "839859b8df8fbb9b75293c448781b41af3ab98d4023f8d02098c08c5358b768e7a264d4b2086721de8883723cf53cfb071caae98c41b8c318a33f070f9536237",
+      "size": 1382704,
+      "download": "https://cdn.modrinth.com/data/jK2xMxSG/versions/1NU2weOx/display-delight-1.8.5-mc26.3.jar",
+      "edges": []
+    },
+    {
+      "projectId": "ge1sOdFH",
+      "versionId": "mS9YLbjr",
+      "version": "21.11.0.17",
+      "channel": "beta",
+      "fileName": "ToughAsNails-fabric-26.3-21.11.0.17.jar",
+      "sha512": "a746c8f790396b1c8d0db803758f3256f7e032db891b4d071cc6775d6808637689091ec3e6d1f68bf7ac766b5df0f47e60035c55adfa864e4ee761098b3d5fed",
+      "size": 735644,
+      "download": "https://cdn.modrinth.com/data/ge1sOdFH/versions/mS9YLbjr/ToughAsNails-fabric-26.3-21.11.0.17.jar",
+      "edges": [
+        {
+          "projectId": "s3dmwKy5",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "e0bNACJD",
+      "versionId": "ebrw0hDS",
+      "version": "26.1.2.0.12",
+      "channel": "beta",
+      "fileName": "SereneSeasons-fabric-26.3-26.1.2.0.12.jar",
+      "sha512": "92d09a617014f4a39a5b9b4fb3a6d4e8a8c28e714bbf7aaaeb487f90526c166288265e57e24b87aa27184ab6de738db6c654190a1373f0b4e112914de145d925",
+      "size": 410645,
+      "download": "https://cdn.modrinth.com/data/e0bNACJD/versions/ebrw0hDS/SereneSeasons-fabric-26.3-26.1.2.0.12.jar",
+      "edges": [
+        {
+          "projectId": "s3dmwKy5",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "P7dR8mSH",
+      "versionId": "uim1dISX",
+      "version": "0.170.0\u002B26.3",
+      "channel": "release",
+      "fileName": "fabric-api-0.170.0\u002B26.3.jar",
+      "sha512": "a6788f663f7ab3744611952a1515d61373beb09d8db2f2646003c0260773da8300f6081eb8b67d485a2a7472b42093b85fb8fade63c4cd0284e24c755c49e854",
+      "size": 1838256,
+      "download": "https://cdn.modrinth.com/data/P7dR8mSH/versions/uim1dISX/fabric-api-0.170.0%2B26.3.jar",
+      "edges": []
+    },
+    {
+      "projectId": "s3dmwKy5",
+      "versionId": "kfFeDnrp",
+      "version": "26.3.0.0.5",
+      "channel": "beta",
+      "fileName": "GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+      "sha512": "f975535e561285898163e7512008fe61ffaac66b6fc60a4e4763d0f2279617f75900d7a2ab2708d8dc348337119df61d2783aa101a9f1a24020f99888aa0d457",
+      "size": 339788,
+      "download": "https://cdn.modrinth.com/data/s3dmwKy5/versions/kfFeDnrp/GlitchCore-fabric-26.3-26.3.0.0.5.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "OsZiaDHq",
+      "versionId": "pB8O6fTf",
+      "version": "2.14.25",
+      "channel": "release",
+      "fileName": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "sha512": "850a061691e57815ba9ab5df9c6ff2ab2a452496660059fec0c6fdeb10cee18b3fd67b3f7b7c5aea5725db5da1df2df68a0b5d9cc04c0ba251524aabac2f4890",
+      "size": 1422746,
+      "download": "https://cdn.modrinth.com/data/OsZiaDHq/versions/pB8O6fTf/CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "hYykXjDp",
+      "versionId": "YkOumqzV",
+      "version": "0.7.7\u002Bfix3\u002B26.3",
+      "channel": "release",
+      "fileName": "fzzy_config-0.7.7\u002Bfix3\u002B26.3.jar",
+      "sha512": "bbf47ab921fec1215d6e59ab0d875b565c22bbf039ae985b6e64313412b66835c443006c428ac9b8ef7ba396a4e0aa2bb0d65126c95a595bc56376655cb1c9ee",
+      "size": 2375413,
+      "download": "https://cdn.modrinth.com/data/hYykXjDp/versions/YkOumqzV/fzzy_config-0.7.7%2Bfix3%2B26.3.jar",
+      "edges": [
+        {
+          "projectId": "Ha28R6CL",
+          "versionId": null,
+          "incompatible": false
+        },
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "pyljrXOa",
+      "versionId": "nzPUDKIz",
+      "version": "1.0.0-beta.28\u002B26.3-fabric",
+      "channel": "beta",
+      "fileName": "diegesis-fabric-26.3-1.0.0-beta.28.jar",
+      "sha512": "d3ae30e66c2e382e1aad7b0ec6236503cb54bd020332b51d8408997a9a16421bb689140487bbfd44d84c19c05526592a51cafefde59d468d131585ac43efc064",
+      "size": 1941829,
+      "download": "https://cdn.modrinth.com/data/pyljrXOa/versions/nzPUDKIz/diegesis-fabric-26.3-1.0.0-beta.28.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "50dA9Sha",
+      "versionId": "xfE3qfr5",
+      "version": "1.11.2",
+      "channel": "release",
+      "fileName": "FreshAnimations_v1.11.2_26.1\u002B.zip",
+      "sha512": "c0a529479b9e43465d8b5c5f939711fded92d92fd26053b75fcbe0560046e23655f2d429d108b286cbfceb0470960b5a519ac2311ab108899b7529b76a9e9e30",
+      "size": 778725,
+      "download": "https://cdn.modrinth.com/data/50dA9Sha/versions/xfE3qfr5/FreshAnimations_v1.11.2_26.1%2B.zip",
+      "edges": []
+    },
+    {
+      "projectId": "405SacPR",
+      "versionId": "4V80raWR",
+      "version": "1.5",
+      "channel": "release",
+      "fileName": "Actually 3D Stuff.zip",
+      "sha512": "59f982bf8a48d10d0b3330fe91defdceb460a83ae2934b3947402f709574a27f263554745d502c7368bfdc5633f1cf300bcdbef8af711f620b8a10317218c84e",
+      "size": 2935691,
+      "download": "https://cdn.modrinth.com/data/405SacPR/versions/4V80raWR/Actually%203D%20Stuff.zip",
+      "edges": []
+    },
+    {
+      "projectId": "uBBepXuH",
+      "versionId": "dTBLoIsL",
+      "version": "1.7.1",
+      "channel": "release",
+      "fileName": "animated-items 1.21.x-26.4 - v1.7.1.zip",
+      "sha512": "5d44e9aa67284d99c96342596ac1facf6310120263c5b1771858c598d7e464678c80e05f841217e1d476042e779cd6247af6dbc7cfad04643f49d89a2925c0f6",
+      "size": 1559182,
+      "download": "https://cdn.modrinth.com/data/uBBepXuH/versions/dTBLoIsL/animated-items%201.21.x-26.4%20-%20v1.7.1.zip",
+      "edges": []
+    },
+    {
+      "projectId": "ZyZknBVG",
+      "versionId": "gWRRuDUY",
+      "version": "1.4.0",
+      "channel": "beta",
+      "fileName": "Visual Effects\u002B.zip",
+      "sha512": "9a7b304909596cda73d61937a6fd839e9a8e42366e747f8ed5d728d79ad4567c854f192b62e29aa26fa9f2a7e57361ef2bc51470de1759ac1f0bfbc719f0603f",
+      "size": 27195450,
+      "download": "https://cdn.modrinth.com/data/ZyZknBVG/versions/gWRRuDUY/Visual%20Effects%2B.zip",
+      "edges": [
+        {
+          "projectId": "3qAYkBMB",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    },
+    {
+      "projectId": "HVnmMxH1",
+      "versionId": "fokAwHpM",
+      "version": "r5.10.1",
+      "channel": "release",
+      "fileName": "ComplementaryReimagined_r5.10.1.zip",
+      "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e",
+      "size": 567666,
+      "download": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "edges": []
+    },
+    {
+      "projectId": "Ha28R6CL",
+      "versionId": "5gm6MHc3",
+      "version": "1.14.4\u002Bkotlin.2.5.0",
+      "channel": "release",
+      "fileName": "fabric-language-kotlin-1.14.4\u002Bkotlin.2.5.0.jar",
+      "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+      "size": 8344584,
+      "download": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "edges": []
+    },
+    {
+      "projectId": "3qAYkBMB",
+      "versionId": "yAdrA45K",
+      "version": "26.3-6.9.1",
+      "channel": "beta",
+      "fileName": "polytone-26.3-6.9.1-fabric.jar",
+      "sha512": "52fe240c0ce9ffbb946424ea0d91cd5aa0c25db748f3fb5709ee6a1db0bda0cbc50ab3c5dc87de0c32d83c38eec93a72191ef0cfc9d0ad3db50ebff351b1c5e3",
+      "size": 1649185,
+      "download": "https://cdn.modrinth.com/data/3qAYkBMB/versions/yAdrA45K/polytone-26.3-6.9.1-fabric.jar",
+      "edges": [
+        {
+          "projectId": "P7dR8mSH",
+          "versionId": null,
+          "incompatible": false
+        }
+      ]
+    }
+  ]
+}

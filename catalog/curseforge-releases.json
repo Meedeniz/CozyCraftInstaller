@@ -1,0 +1,23 @@
+{
+  "1743441": {
+    "version": "0.18.30",
+    "channel": "beta",
+    "minecraft": "26.3",
+    "checked": "2026-12-20",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/cinematic-interactions/files/9345442"
+  },
+  "1757481": {
+    "version": "0.6.2",
+    "channel": "release",
+    "minecraft": "26.3",
+    "checked": "2026-12-20",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/weather-glass/files/9613436"
+  },
+  "1869941": {
+    "version": "1.0.0",
+    "channel": "release",
+    "minecraft": "26.3",
+    "checked": "2026-12-20",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/hold-my-items-iris-crash-fix/files/10247669"
+  }
+}
